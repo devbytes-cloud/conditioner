@@ -1,6 +1,6 @@
 module github.com/devbytes-cloud/conditioner
 
-go 1.27.3
+go 1.27.5
 
 require (
 	github.com/mitchellh/go-homedir v1.1.0
