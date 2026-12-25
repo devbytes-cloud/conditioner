@@ -1,5 +1,48 @@
 # Changelog
 
+## [1.7.0](https://github.com/devbytes-cloud/conditioner/compare/v1.6.6...v1.7.0) (2026-12-25)
+
+
+### ⚠ BREAKING CHANGES
+
+* **github-action:** Update action golangci/golangci-lint-action (v9.3.0 ➔ v10.0.0) ([#286](https://github.com/devbytes-cloud/conditioner/issues/286))
+
+### chore
+
+* release 1.7.0 ([df44b21](https://github.com/devbytes-cloud/conditioner/commit/df44b21db4b502acc16a532b37039de997939e8b))
+
+
+### Features
+
+* **container:** update image alpine/kubectl (1.37.2 ➔ 1.38.0) ([#284](https://github.com/devbytes-cloud/conditioner/issues/284)) ([afefdbc](https://github.com/devbytes-cloud/conditioner/commit/afefdbc8ed8d541387b56a2fce898cf9dcfd273c))
+* **deps:** update go module directive (1.26.0 ➔ 1.27.3) ([#276](https://github.com/devbytes-cloud/conditioner/issues/276)) ([e792cff](https://github.com/devbytes-cloud/conditioner/commit/e792cff6727a3fc2fa9953220388ee597022b29d))
+* **deps:** update kubernetes monorepo (v0.37.2 ➔ v0.38.0) ([#283](https://github.com/devbytes-cloud/conditioner/issues/283)) ([cda2378](https://github.com/devbytes-cloud/conditioner/commit/cda23783cd6c5ca8627baaaf2e5fc429267c6104))
+* **deps:** update module github.com/spf13/pflag (v1.0.10 ➔ v1.1.0) ([#280](https://github.com/devbytes-cloud/conditioner/issues/280)) ([b42076b](https://github.com/devbytes-cloud/conditioner/commit/b42076b329fe357466384a06c84dd5fca14122ee))
+* **deps:** update module golang.org/x/term (v0.45.0 ➔ v0.49.0) ([#277](https://github.com/devbytes-cloud/conditioner/issues/277)) ([9ee8f74](https://github.com/devbytes-cloud/conditioner/commit/9ee8f74fb1c1254a60b4ea541e15d96ef87bafe0))
+
+
+### Bug Fixes
+
+* **container:** update image alpine/kubectl (1.37.0 ➔ 1.37.2) ([#269](https://github.com/devbytes-cloud/conditioner/issues/269)) ([b54a877](https://github.com/devbytes-cloud/conditioner/commit/b54a87794e28b0a6a3c68343ecfe6dd9650ca93b))
+* **deps:** update go module directive (1.27.3 ➔ 1.27.5) ([#281](https://github.com/devbytes-cloud/conditioner/issues/281)) ([9b2885d](https://github.com/devbytes-cloud/conditioner/commit/9b2885d30bd53a9ea3dade0121baf8dfc9f8d3bb))
+* **deps:** update kubernetes monorepo (v0.37.0 ➔ v0.37.2) ([#270](https://github.com/devbytes-cloud/conditioner/issues/270)) ([7e769bb](https://github.com/devbytes-cloud/conditioner/commit/7e769bb74c825726a3dfc6775ceea4dd52e92b66))
+* **release-please:** update config to show ci changes ([4bec901](https://github.com/devbytes-cloud/conditioner/commit/4bec901dcd9dbfcf498ce9415fe6f5454cca6c58))
+
+
+### CI
+
+* **github-action:** pin dependencies ([#266](https://github.com/devbytes-cloud/conditioner/issues/266)) ([f9845ed](https://github.com/devbytes-cloud/conditioner/commit/f9845ed82b03d1ada5ed30b62f0145b56aa9801a))
+* **github-action:** update action actions/checkout (v7.0.0 ➔ v7.0.1) ([#267](https://github.com/devbytes-cloud/conditioner/issues/267)) ([e3f484e](https://github.com/devbytes-cloud/conditioner/commit/e3f484ec5922d0be5fb1c05dea012a28134ef68e))
+* **github-action:** update action actions/setup-go (v7.0.0 ➔ v7.1.0) ([#282](https://github.com/devbytes-cloud/conditioner/issues/282)) ([95be6f2](https://github.com/devbytes-cloud/conditioner/commit/95be6f2ed83a5b29350359aa84e5cf6bd3cecc0f))
+* **github-action:** update action actions/upload-artifact (v7.0.0 ➔ v7.0.2) ([#268](https://github.com/devbytes-cloud/conditioner/issues/268)) ([3bbdd19](https://github.com/devbytes-cloud/conditioner/commit/3bbdd19a5c0814d67a1dcfaafa328b86b267311f))
+* **github-action:** update action docker/login-action (v4.0.0 ➔ v4.8.0) ([#271](https://github.com/devbytes-cloud/conditioner/issues/271)) ([1ef2e88](https://github.com/devbytes-cloud/conditioner/commit/1ef2e88d05b19b91004d3b0134541479b98c7ee0))
+* **github-action:** update action docker/setup-buildx-action (v4.0.0 ➔ v4.4.1) ([#272](https://github.com/devbytes-cloud/conditioner/issues/272)) ([7f23c76](https://github.com/devbytes-cloud/conditioner/commit/7f23c76cfba936f88bd58a8ad302c66ed06cbf83))
+* **github-action:** update action docker/setup-qemu-action (v4.0.0 ➔ v4.4.0) ([#273](https://github.com/devbytes-cloud/conditioner/issues/273)) ([226ca46](https://github.com/devbytes-cloud/conditioner/commit/226ca460a1458a67bcfb4cba010356df85bc50b9))
+* **github-action:** update action golangci/golangci-lint-action (v9.0.0 ➔ v9.3.0) ([#274](https://github.com/devbytes-cloud/conditioner/issues/274)) ([adffac4](https://github.com/devbytes-cloud/conditioner/commit/adffac441e0a0ea656568363522901af8bd91afd))
+* **github-action:** Update action golangci/golangci-lint-action (v9.3.0 ➔ v10.0.0) ([#286](https://github.com/devbytes-cloud/conditioner/issues/286)) ([c7c7f6d](https://github.com/devbytes-cloud/conditioner/commit/c7c7f6deb3febe69801ad4ffa7ecd9dd846647e6))
+* **github-action:** update action googleapis/release-please-action (v5.0.0 ➔ v5.0.4) ([#285](https://github.com/devbytes-cloud/conditioner/issues/285)) ([bb905d3](https://github.com/devbytes-cloud/conditioner/commit/bb905d346f27f00ebb5893b6d18b91892fc1a990))
+* **github-action:** update action goreleaser/goreleaser-action (v7.0.0 ➔ v7.3.0) ([#275](https://github.com/devbytes-cloud/conditioner/issues/275)) ([7b5d584](https://github.com/devbytes-cloud/conditioner/commit/7b5d5843d9c3cbabc92b2a0f97981ad08b87aad1))
+
 ## [1.6.6](https://github.com/devbytes-cloud/conditioner/compare/v1.6.5...v1.6.6) (2026-09-16)
 
 
